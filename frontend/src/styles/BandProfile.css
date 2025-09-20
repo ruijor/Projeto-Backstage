@@ -1,0 +1,286 @@
+.band-profile-container {
+    padding: 1rem;
+
+  }
+  
+  .band-profile-navbar {
+    background-color: #e43d12; /* Laranja forte */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0.6rem 2rem;
+    position: relative;
+  }
+  
+  .band-profile-navbar button {
+    background: none;
+    border: none;
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+  }
+  
+  .band-profile-navbar button.active {
+    color: #F6AA95;
+    border-bottom: 3px solid white;
+  }
+  
+  .band-profile-image-container {
+    position: absolute;
+    left: 50%;
+    height: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    background-color: #e43d12;
+    
+    border-radius: 1.5rem;
+  }
+  
+  .band-profile-image {
+    width: 200px;
+    object-fit: contain;
+    border-radius: 1.5rem;
+    border-color: #e43d12;
+    border-style: solid;
+    margin-bottom: 10rem;
+  }
+  
+  
+.band-profile-image-container h2 {
+  margin-top: 0.5rem;
+  margin-bottom: 0.2rem;
+  color: white;
+  font-size: 1.5rem;
+}
+
+.band-profile-image-container p {
+  margin: 0;
+  color: white;
+  font-size: 1rem;
+}
+
+.Band-profile-Title {
+  text-align: center;
+  color: #e43d12;
+}
+
+.Band-profile-Title p {
+  font-weight: bold;
+} 
+
+  .band-profile-content {
+    margin-top: 5rem;
+  }
+  
+  .band-profile-separator {
+    margin: 1.5rem 0;
+    border: 1px solid #e43d12;
+  }
+  
+  /* members */
+  .band-profile-members-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+
+    .band-profile-member-pill {
+    background: #f5772a;
+    color: white;
+    padding: 0 0.5rem 0 0;
+    border-radius: 2rem;
+    display: flex;
+    align-items: center;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+  }
+  
+  .band-profile-vacancy-pill {
+    width: 16%;
+  }
+
+  .owner {
+    background-color: #e43d12 !important; /* Laranja mais escuro para fundador */
+  }
+  
+
+  .band-profile-member-avatar img {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    vertical-align: middle;
+  }
+  .band-profile-member-avatar {
+    margin-right: 0.5rem;
+  }
+  
+  
+  .band-profile-member-info {
+    font-weight: bold;
+    white-space: nowrap;
+  }
+  
+  .band-profile-member-icon img {
+    width: 24px;
+    height: 24px;
+    margin-left: 0.5rem;
+  }
+  
+  /* gallery */
+  .band-profile-gallery-wrapper {
+    margin-top: 2rem;
+  }
+  
+  .band-profile-gallery-title {
+    font-weight: bold;
+    color: #e43d12;
+    margin-bottom: 1rem;
+  }
+  
+  .band-profile-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(10%, 20%));
+    gap: 1rem;
+  }
+  
+  .band-profile-gallery-card {
+    border-radius: 1rem;
+    overflow: hidden;
+    border: 3px solid #e43d12;
+    background: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+  
+  .band-profile-gallery-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .band-profile-events-section {
+    margin-top: 2rem;
+  }
+  .band-profile-event-title {
+    color: #e43d12;
+    font-weight: bold;
+    margin-bottom: 1rem;
+  }
+  .band-profile-event-cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1rem;
+  }
+  .band-profile-event-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+  }
+  .band-profile-event-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+  }
+  .band-profile-event-info {
+    padding: 0.5rem 1rem;
+    color: #e43d12;
+  }
+  .band-profile-event-description {
+    font-size: 0.9rem;
+    color: #f5772a;
+  }
+  .band-profile-view-more-btn {
+    background: #e43d12;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 0.5rem;
+  }
+  
+  
+
+
+
+  /*VACANCY MODAL*/
+  .candidates-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem;
+  justify-content: center;
+}
+
+.candidate-box {
+  background-color: #fff;
+  border: 2px solid #ccc;
+  border-radius: 1rem;
+  padding: 1rem;
+  width: 240px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.candidate-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 0.5rem;
+  border: 2px solid #ddd;
+}
+
+.candidate-info {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.candidate-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.candidate-actions button {
+  border: none;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+.info-button {
+  background-color: #007bff;
+  color: white;
+}
+
+.info-button:hover {
+  background-color: #0056b3;
+}
+
+.accept-button {
+  background-color: #28a745;
+  color: white;
+}
+
+.accept-button:hover {
+  background-color: #218838;
+}
+
+.reject-button {
+  background-color: #dc3545;
+  color: white;
+}
+
+.reject-button:hover {
+  background-color: #c82333;
+}

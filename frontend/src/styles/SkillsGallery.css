@@ -1,0 +1,289 @@
+.skills-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.skill-card {
+  background-color: #EBE9E1;
+  color: #333;
+  border-radius: 12px;
+  border: 5px solid #E44727;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.skill-card:hover {
+  transform: scale(1.02);
+}
+
+.skill-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.skill-icon {
+  font-size: 32px;
+  padding: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 42px;
+  height: 42px;
+}
+
+.skill-category {
+  font-size: 20px;
+  font-weight: bold;
+  color: #e44727;
+  margin: 0;
+}
+
+.skill-experience {
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+.skill-genres {
+  margin-top: 10px;
+}
+
+.skill-genres p {
+  margin: 5px 0;
+  font-weight: bold;
+}
+
+.genre-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 5px;
+}
+
+.genre-tag {
+  background-color: #f5f5f5;
+  color: #e44727;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+
+/* Modal de detalhes da skill */
+.skill-modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.skill-modal-content {
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  position: relative;
+  text-align: center;
+}
+
+.skill-modal-content h2 {
+  margin-top: 0;
+  color: #e44727;
+}
+
+.skill-modal-content .skill-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.skill-modal-content .genre-tag {
+  margin-top: 10px;
+}
+
+.skill-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 16px;
+  font-size: 24px;
+  background: none;
+  border: none;
+  color: #999;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.skill-modal-close:hover {
+  color: #e44727;
+}
+
+/* Estilos para a modal do Material UI */
+.modal-container {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 50px 50px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  z-index: 1000;
+  width: 90%;
+  max-width: 300px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.skill-modal {
+  width: 500px;
+}
+
+.skill-details {
+  text-align: left;
+  margin-top: 15px;
+}
+
+.skill-details p {
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+.skill-qualification {
+  background-color: #f8f8f8;
+  padding: 8px 12px;
+  border-radius: 8px;
+  display: inline-block;
+  margin-top: 5px;
+}
+
+/* Estilos para o certificado dentro da modal */
+.certificate-section {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 3px solid #E44727;
+  text-align: center;
+}
+
+.certificate-section h4 {
+  color: #E44727;
+  font-size: 18px;
+  margin: 0 0 15px 0;
+  font-weight: bold;
+}
+
+.certificate-image-container {
+  background-color: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #e44727;
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin: 0 auto;
+  max-width: 95%;
+}
+
+.certificate-image {
+  width: 300px;
+  height: 200px;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.certificado-preview {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.certificado-preview strong {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.certificado-img {
+  width: 320px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #e44727;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsivo */
+@media (max-width: 500px) {
+  .certificado-img {
+    width: 240px;
+    height: 150px;
+  }
+}
+
+
+.loading-certificate {
+  text-align: center;
+  padding: 30px 20px;
+  color: #666;
+  font-style: italic;
+  background-color: #f8f8f8;
+  border-radius: 8px;
+  border: 1px dashed #ccc;
+}
+
+.large-icon {
+  width: 56px;
+  height: 56px;
+  font-size: 38px;
+  padding: 8px;
+}
+
+@media (max-width: 500px) {
+  .skills-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 28px;
+  }
+
+  .skill-category {
+    font-size: 18px;
+  }
+
+  .skill-card {
+    padding: 16px;
+  }
+
+  .genre-tag {
+    font-size: 13px;
+    padding: 4px 8px;
+  }
+
+  .skill-modal {
+    width: 90%;
+  }
+
+  .certificate-image {
+    width: 240px;
+    height: 160px;
+  }
+
+  .certificate-section h4 {
+    font-size: 16px;
+  }
+}

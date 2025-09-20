@@ -1,0 +1,40 @@
+.input-group {
+    margin-bottom: 2rem;
+    width: 100%;
+}
+
+.input-group input {
+    padding: 10px;
+    font-size: 14px;
+    font-family: 'Libre Bodoni', serif;
+    color: #929292;
+    background-color: #D9D9D9;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding-right: 40px;
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.input-group input:focus {
+    border-color: #E43D12;
+    color: #E43D12;
+}
+
+.input-group input::placeholder,
+.password-input-container input::placeholder {
+    color: #929292;
+}
+
+.input-group input:focus-visible,
+.password-input-container input:focus-visible {
+  outline: none;
+}
+
+.input-group input:focus,
+.password-input-container input:focus {
+  border-color: #E43D12;
+  color: #E43D12;
+}
+

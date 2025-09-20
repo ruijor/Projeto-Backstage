@@ -1,0 +1,67 @@
+.motivo-title {
+    text-align: center;
+    font-size: 2rem;
+    color: #E43D12;
+    font-family: 'Libre Bodoni', serif;
+    margin-bottom: 2rem;
+  }
+  
+  .motivo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    justify-items: center;
+    align-items: center;
+    margin-bottom: 2rem;
+  }
+  
+  .motivo-card {
+    background: linear-gradient(145deg, #E43D12, #EFB11D);
+    border-radius: 12px;
+    width: 160px;
+    height: 160px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    text-align: center;
+  }
+  
+  .motivo-card:hover {
+    transform: scale(1.05);
+  }
+  
+  .motivo-card img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 0.5rem;
+  }
+  
+  .motivo-card span {
+    font-size: 1.5rem;
+  }
+  
+  .motivo-container .btn-motivation {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  
+  
+  @media (max-width: 768px) {
+    .motivo-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .motivo-card {
+      width: 100%;
+      max-width: 280px;
+    }
+  }
+  

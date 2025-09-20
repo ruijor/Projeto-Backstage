@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\joaoc\\Documents\\Github\\Backstage\\backend.IntegrationTests\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7EC8BE2A-5899-F835-7039-373C31F6153F}|backend.IntegrationTests.csproj|c:\\users\\joaoc\\documents\\github\\backstage\\backend.integrationtests\\tokenhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EC8BE2A-5899-F835-7039-373C31F6153F}|backend.IntegrationTests.csproj|solutionrelative:tokenhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EC8BE2A-5899-F835-7039-373C31F6153F}|backend.IntegrationTests.csproj|c:\\users\\joaoc\\documents\\github\\backstage\\backend.integrationtests\\bandintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EC8BE2A-5899-F835-7039-373C31F6153F}|backend.IntegrationTests.csproj|solutionrelative:bandintegrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EC8BE2A-5899-F835-7039-373C31F6153F}|backend.IntegrationTests.csproj|c:\\users\\joaoc\\documents\\github\\backstage\\backend.integrationtests\\customwebapplicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EC8BE2A-5899-F835-7039-373C31F6153F}|backend.IntegrationTests.csproj|solutionrelative:customwebapplicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TokenHelper.cs",
+              "DocumentMoniker": "C:\\Users\\joaoc\\Documents\\Github\\Backstage\\backend.IntegrationTests\\TokenHelper.cs",
+              "RelativeDocumentMoniker": "TokenHelper.cs",
+              "ToolTip": "C:\\Users\\joaoc\\Documents\\Github\\Backstage\\backend.IntegrationTests\\TokenHelper.cs",
+              "RelativeToolTip": "TokenHelper.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T14:59:33.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BandIntegrationTests.cs",
+              "DocumentMoniker": "C:\\Users\\joaoc\\Documents\\Github\\Backstage\\backend.IntegrationTests\\BandIntegrationTests.cs",
+              "RelativeDocumentMoniker": "BandIntegrationTests.cs",
+              "ToolTip": "C:\\Users\\joaoc\\Documents\\Github\\Backstage\\backend.IntegrationTests\\BandIntegrationTests.cs",
+              "RelativeToolTip": "BandIntegrationTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T17:29:54.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomWebApplicationFactory.cs",
+              "DocumentMoniker": "C:\\Users\\joaoc\\Documents\\Github\\Backstage\\backend.IntegrationTests\\CustomWebApplicationFactory.cs",
+              "RelativeDocumentMoniker": "CustomWebApplicationFactory.cs",
+              "ToolTip": "C:\\Users\\joaoc\\Documents\\Github\\Backstage\\backend.IntegrationTests\\CustomWebApplicationFactory.cs",
+              "RelativeToolTip": "CustomWebApplicationFactory.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T17:21:40.538Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

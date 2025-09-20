@@ -1,0 +1,101 @@
+.userchat-profilebanner {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #f04e23;
+  padding: 15px 0;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+  min-height: 35px;
+}
+
+.chat-section {
+  padding: 0 2rem;
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  height: 45vh;
+  gap: 1rem;
+  overflow-y: auto; /* Permite rolagem vertical */
+  padding-right: 1rem; /* Para evitar sobreposição com a barra de rolagem */
+  scrollbar-width: thin; /* Para navegadores compatíveis */
+  scrollbar-color: #E43D12 #EBE9E1; /* Cor da barra e fundo (Firefox) */
+  background-color: #EBE9E1; /* Fundo da seção */
+}
+
+.chat-message {
+  max-width: 60%;
+  padding: 1rem;
+  border-radius: 10px;
+  word-wrap: break-word;
+  font-size: 1rem;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-message p {
+  font-weight: bold;
+  margin: 0;
+}
+
+.chat-message.sent {
+  background-color: #E43D12;
+  color: #FFFFFF;
+  align-self: flex-end;
+  text-align: right;
+}
+
+.chat-message.received {
+  background-color: #F6AA95;
+  color: #E43D12;
+  align-self: flex-start;
+  text-align: left;
+}
+
+.timestamp {
+  font-size: 0.75rem;
+  opacity: 0.6;
+  margin-top: 0.5rem;
+  display: block;
+}
+
+.chat-message .timestamp {
+  font-size: 0.75rem;
+  margin-top: 0.5rem;
+  opacity: 0.7;
+}
+
+.message-input-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  margin-bottom: 2rem;
+  position: sticky;
+  bottom: 0;
+  background-color: #EBE9E1;
+}
+
+.message-input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 2px solid #E43D12;
+  border-radius: 8px;
+  background: transparent;
+  color: #E43D12;
+  font-size: 1rem;
+  outline: none;
+}
+
+.send-button {
+  background-color: #E43D12;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

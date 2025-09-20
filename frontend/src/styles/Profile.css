@@ -1,0 +1,338 @@
+/* Estilo para o container do carregamento */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+  color: #f04e23;
+}
+
+/* Estilo do círculo giratório (spinner) */
+.spinner {
+  border: 4px solid #f3f3f3; /* Cor da borda do círculo */
+  border-top: 4px solid #f04e23; /* Cor da borda superior do círculo */
+  border-radius: 50%;
+  width: 50px; /* Tamanho do círculo */
+  height: 50px; /* Tamanho do círculo */
+  animation: spin 2s linear infinite; /* Animação para girar o círculo */
+  margin-bottom: 20px;
+}
+
+.userBand-loading{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.studio-img {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Definição da animação de rotação */
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.perfil-musico-page {
+  font-family: Arial, sans-serif;
+  background-color: #ebe9e1;
+  min-height: 100vh;
+}
+
+.perfil-tabs {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #f04e23;
+  padding: 15px 0;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+  max-height: 35px;
+}
+
+.tab-group {
+  display: flex;
+  gap: 10px;
+}
+
+.tab {
+  background: none;
+  border: none;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+.tab:hover {
+  text-decoration: underline;
+}
+
+.tab.active {
+  background-color: transparent;
+  color: #f6aa95;
+}
+
+.tab-spacer {
+  width: 120px;
+  height: 1px;
+}
+
+.perfil-photo {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  margin-top: -28px;
+}
+
+/* Imagem de perfil */
+.placeholder-photo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #f04e23;
+  background-color: #f2f2f2;
+  transition: filter 0.3s ease;
+  z-index: 1;
+}
+
+/* Overlay com ícone e blur */
+.photo-overlay {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 100px;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+  z-index: 2;
+  pointer-events: none; /* impede que ela bloqueie o hover da imagem */
+  border: 6px solid #f04e23;
+}
+
+/* Hover para mostrar a overlay */
+.placeholder-photo:hover + .photo-overlay {
+  opacity: 1;
+}
+
+.placeholder-photo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #f04e23;
+  background-color: #f2f2f2;
+  cursor: pointer;
+}
+
+.button {
+  margin-top: 25px;
+}
+
+.edit-profile {
+  margin-top: 60px;
+  margin-bottom: 20px;
+  padding: 0 40px;
+  justify-content: left;
+}
+
+.edit-profile h3 {
+  color: #f04e23;
+  margin-bottom: 15px;
+}
+
+.perfil-info {
+  margin-top: 60px;
+  padding: 0 40px;
+  justify-content: left;
+}
+
+.user-main-info {
+  text-align: center;
+}
+
+.perfil-info h2 {
+  color: #f04e23;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.descricao {
+  font-size: 16px;
+  color: #f04e23;
+  margin-top: 10px;
+}
+
+.descricao-texto {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #f04e23;
+  text-align: justify;
+}
+
+.perfil-galeria,
+.perfil-events,
+.perfil-skills,
+.perfil-services,
+.perfil-studios {
+  margin-top: 40px;
+  padding: 0 20px;
+}
+
+.perfil-galeria h3,
+.perfil-events h3,
+.perfil-skills h3,
+.perfil-services h3,
+.perfil-studios h3 {
+  text-align: left;
+  color: #f04e23;
+  margin-bottom: 20px;
+  margin-left: 20px;
+}
+
+.galeria-header h3 {
+  text-align: left;
+  color: #f04e23;
+  margin-bottom: 20px;
+}
+
+.galeria-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.add-button {
+  width: 2.5rem;
+  height: 2.5rem;
+  background-color: #e43d12;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+}
+
+.add-button:hover {
+  background-color: #efb11d;
+}
+
+.add-button svg {
+  color: white;
+}
+
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  justify-content: center;
+}
+
+.perfil-services {
+  padding: 0 40px;
+  margin-top: 10px;
+}
+
+.galeria-grid img {
+  width: 100%;
+  max-width: 200px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 3px solid #f04e23;
+  margin: 0 auto;
+}
+.perfil-studio-grid {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 20px;
+  padding-bottom: 30px;
+  height: auto;
+  max-height: 200px;
+  width: 100%;
+  scrollbar-width: thin;
+  scrollbar-color: #f04e23 #f0f0f0;
+}
+
+.perfil-studio-grid::-webkit-scrollbar {
+  height: 8px;
+}
+
+.perfil-studio-grid::-webkit-scrollbar-thumb {
+  background-color: #f04e23;
+  border-radius: 10px;
+}
+
+
+.profile-image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 120px;
+  height: 120px;
+  margin: 0 10px;
+}
+
+.no-media-message {
+  padding-top: 8rem;
+  text-align: center;
+  font-size: 16px;
+  color: #f04e23;
+  margin-top: 20px;
+}
+
+@media (max-width: 1100px) {
+  .tab,
+  .tab.active {
+    display: none;
+  }
+
+  .perfil-tabs {
+    min-height: 35px;
+    color: #ffffff;
+  }
+}
+
+/* Adicionando ao Profile.css para os tabs */
+.perfil-tabs .tab {
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.perfil-tabs .tab.active {
+  background-color: #e44727;
+  color: white;
+}
+
+.profile-h3 {
+  color: #f04e23;
+  font-size: 24px;
+  margin-top: 50px;
+  margin-left: 20px;
+  margin-bottom: 20px;
+}

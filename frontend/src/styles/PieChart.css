@@ -1,0 +1,31 @@
+.pie-chart-container {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  margin: 0 auto;
+  padding: 1rem;
+  background: #1e1e2f;
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px white;
+  color: white;
+}
+
+.pie-chart-loading {
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* Ajustes diretos para as legendas do Chart.js */
+.pie-chart-container canvas {
+  margin-bottom: 1rem;
+}
+
+.chartjs-legend li span {
+  color: white !important;
+  font-size: 0.9rem;
+}

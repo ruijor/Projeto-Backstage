@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+25&display=swap');
+
+.banner-container {
+    width: 45vw;
+    min-height: 100vh;
+    background: linear-gradient(45deg, #E43D12, #EFB11D, #E43D12);
+    background-size: 300% 300%;
+    animation: gradientAnimation 6s infinite alternate;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+    100% {
+        background-position: 100% 50%;
+    }
+}
+
+
+.banner-title {
+  font-size: 3rem;
+  font-family: 'Jersey 25', sans-serif;
+  font-weight: bold;
+}
+
+.banner-heading {
+    font-size: 8rem;
+    font-family: 'Jersey 25', sans-serif;
+    font-weight: bold;
+    margin: 0;
+    line-height: 1;
+}
+
+.banner-heading.back {
+    margin-bottom: -1rem;
+  }
+  
+.banner-heading.stage {
+    margin-top: -1rem;
+}
+
+.banner-text {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  text-align: center;
+  max-width: 25rem;
+}

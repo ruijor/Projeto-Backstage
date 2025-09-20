@@ -1,0 +1,74 @@
+.evento-card {
+    width: 400px;
+    height: 450px;
+    background-color: #E5E5E5;
+    border: 10px solid #D0D0D0;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    font-family: 'Roboto', sans-serif;
+  }
+  
+  .evento-imagem {
+    width: 100%;
+    min-height: 220px;
+    max-height: 220px;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+  }
+  
+  .evento-info {
+    width: 100%;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+  }
+  
+  .evento-info h2,
+  .evento-info h3,
+  .evento-info p {
+    color: #E43D12;
+    font-weight: bold;
+    margin: 10px 0;
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+  
+  .evento-info h2 {
+    font-size: 1.5rem;
+  }
+  
+  .evento-info h3 {
+    font-size: 1.2rem;
+  }
+  
+  .evento-datas {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+  }
+  
+  .evento-botao {
+    background-color: #E43D12;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: 'Roboto', sans-serif;
+    margin-top: auto;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    transition: background-color 0.3s ease;    
+  }
+
+  .evento-botao:hover {
+    background-color: #EFB11D;
+  }

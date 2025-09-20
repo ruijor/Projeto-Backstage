@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "backend.IntegrationTests", "backend.IntegrationTests.csproj", "{7EC8BE2A-5899-F835-7039-373C31F6153F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7EC8BE2A-5899-F835-7039-373C31F6153F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7EC8BE2A-5899-F835-7039-373C31F6153F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7EC8BE2A-5899-F835-7039-373C31F6153F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7EC8BE2A-5899-F835-7039-373C31F6153F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D27CE597-C82C-4A93-A073-F317CB142F78}
+	EndGlobalSection
+EndGlobal

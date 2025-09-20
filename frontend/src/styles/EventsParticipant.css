@@ -1,0 +1,136 @@
+.events-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.event-card {
+  background-color: #EBE9E1;
+  color: #333;
+  border-radius: 12px;
+  border: 5px solid #E44727;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.location-row {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.event-card-hidden {
+  opacity: 0.6;
+}
+
+.toggle-visibility-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #666;
+  padding: 0;
+  margin-left: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.toggle-visibility-btn:hover {
+  color: #E44727;
+}
+
+
+.event-card-body {
+  cursor: pointer;
+}
+
+.event-image-container {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.event-image {
+  width: 100%;
+  max-height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.event-basic-footer {
+  margin-top: 8px;
+  text-align: center;
+}
+
+.event-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #E44727;
+}
+
+.event-info {
+  font-size: 16px;
+  margin: 6px 0;
+}
+
+.modal-container.event-modal {
+  width: 500px;
+  background-color: #EBE9E1;
+  border-radius: 12px;
+  padding: 24px;
+  outline: none;
+  max-width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+.event-details {
+  text-align: left;
+  margin-top: 15px;
+}
+
+.event-details p {
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+.no-media-message {
+  text-align: center;
+  padding: 20px;
+  font-style: italic;
+  color: #666;
+}
+
+/* Responsivo */
+@media (max-width: 500px) {
+  .events-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .event-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 28px;
+  }
+
+  .event-title {
+    font-size: 18px;
+  }
+
+  .event-card {
+    padding: 16px;
+  }
+
+  .event-modal {
+    width: 90%;
+  }
+
+  .event-image {
+    max-height: 150px;
+  }
+}

@@ -1,0 +1,43 @@
+version: '3.8'
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: backstage_db
+      MYSQL_USER: backstage_user
+      MYSQL_PASSWORD: backstage_pass
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./db/init:/docker-entrypoint-initdb.d
+    restart: always
+    networks:
+      - backstage_network
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: backend
+    ports:
+      - "3002:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+    volumes:
+      - backend:/app/files
+    depends_on:
+      - mysql
+    restart: always
+    networks:
+      - backstage_network
+
+networks:
+  backstage_network:
+
+volumes:
+  mysql_data:
+  backend:

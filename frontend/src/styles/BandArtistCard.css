@@ -1,0 +1,64 @@
+.bandartist-card {
+  width: 435px;
+  height: 205px;
+  background-color: #E5E5E5;
+  border: 10px solid #D0D0D0;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  overflow: hidden;
+  font-family: 'Roboto', sans-serif;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bandartist-card:hover {
+  border-color: #E43D12;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+
+  .bandartist-card:hover {
+    border: 10px solid #E43D12;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  .bandartist-image {
+    width: 100%;
+    height: 100%;
+    max-width: 220px;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+  }
+  
+  .bandartist-info {
+    width: 100%;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+  }
+  
+  .bandartist-info h2,
+  .bandartist-info h3,
+  .bandartist-info p {
+    color: #E43D12;
+    font-weight: bold;
+    margin: 10px 0;
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+  
+  .bandartist-info h2 {
+    font-size: 1.5rem;
+  }
+  
+  .evento-info h3 {
+    font-size: 1.2rem;
+  }
+
+  
+  
